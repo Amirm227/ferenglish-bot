@@ -1,0 +1,57 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ferenglish-bot-test",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ferenglish-bot-test-db",
+      "database_id": "local-test-database",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "BOT_TOKEN": "integration-test-token",
+    "WEBHOOK_SECRET": "integration-test-secret",
+    "TELEGRAM_API_BASE_URL": "http://127.0.0.1:8790/bot-test",
+    "ADMIN_IDS": "9001",
+    "PAYMENT_CHANNEL_ID": "-1001",
+    "ASSESSMENT_CHANNEL_ID": "-1002",
+    "FINAL_REGISTRATION_CHANNEL_ID": "-1003",
+    "FREE_SESSIONS_PER_REFERRAL": "1",
+    "VOICE_MOTIVATION": "motivation-voice",
+    "VOICE_AGE_TEST": "age-test-voice",
+    "VOICE_OVER_16_1": "over-1",
+    "VOICE_OVER_16_2": "over-2",
+    "VOICE_OVER_16_3": "over-3",
+    "VOICE_OVER_16_4": "over-4",
+    "VOICE_OVER_16_5": "over-5",
+    "VOICE_OVER_16_6": "over-6",
+    "VOICE_UNDER_16_1": "under-1",
+    "VOICE_UNDER_16_2": "under-2",
+    "VOICE_UNDER_16_3": "under-3",
+    "VOICE_UNDER_16_4": "under-4",
+    "VOICE_UNDER_16_5": "under-5",
+    "VOICE_UNDER_16_6": "under-6",
+    "VOICE_UNDER_16_7": "under-7",
+    "VOICE_UNDER_16_8": "under-8",
+    "VOICE_UNDER_16_9": "under-9",
+    "VOICE_UNDER_16_10": "under-10",
+    "VOICE_UNDER_16_11": "under-11",
+    "VOICE_UNDER_16_12": "under-12",
+    "VOICE_UNDER_16_13": "under-13",
+    "VOICE_UNDER_16_14": "under-14",
+    "VOICE_UNDER_16_15": "under-15",
+    "VOICE_UNDER_16_16": "under-16",
+    "VOICE_UNDER_16_17": "under-17",
+    "VOICE_UNDER_16_18": "under-18",
+    "VOICE_UNDER_16_19": "under-19",
+    "VOICE_UNDER_16_20": "under-20"
+  }
+}

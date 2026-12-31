@@ -1,0 +1,28 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "ferenglish-bot",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-09-01",
+	"workers_dev": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "ferenglish-bot-db",
+			"database_id": "36e8bdce-b44d-4be3-a644-ec886140eed9",
+			"migrations_dir": "migrations"
+		},
+		{
+			"binding": "ferenglish_bot_db",
+			"database_name": "ferenglish-bot-db",
+			"database_id": "36e8bdce-b44d-4be3-a644-ec886140eed9"
+		}
+	],
+	"assets": {
+		"directory": "public",
+		"binding": "ASSETS",
+		"run_worker_first": true
+	}
+}

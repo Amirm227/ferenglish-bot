@@ -1,0 +1,26 @@
+{
+  "name": "ferenglish-bot-worker",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node scripts/integration-test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 migrations apply ferenglish-bot-db --local",
+    "db:remote": "wrangler d1 migrations apply ferenglish-bot-db --remote",
+    "prepare:secrets": "node scripts/prepare-worker-secrets.mjs",
+    "webhook": "node scripts/set-webhook.mjs",
+    "webhook:remove": "node scripts/remove-webhook.mjs",
+    "cf-types": "wrangler types"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260902.1",
+    "typescript": "^5.9.2",
+    "wrangler": "^4.34.0"
+  }
+}
